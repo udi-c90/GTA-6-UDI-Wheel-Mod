@@ -1,3 +1,4 @@
+![GTA 6 – UDI Wheel Mod](GTA%206%20UDI%20Wheel%20Mod%20showcase.png)
 # GTA 6 – UDI Wheel Mod
 
 ### Developed by UDI Gaming & Simulation
