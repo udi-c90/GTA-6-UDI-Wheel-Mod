@@ -1,88 +1,26 @@
-![GTA 6 – UDI Wheel Mod](GTA%206%20UDI%20Wheel%20Mod%20showcase.png)
-# GTA 6 – UDI Wheel Mod
+﻿# GTA 6 UDI Wheel Mod v0.9.1
+Developed by UDI Gaming & Simulation.
 
-### Developed by UDI Gaming & Simulation
+This repository contains the C++ source snapshot for v0.9.1, including the native-clutch revision. This is an unofficial independent modification.
 
-UDI Wheel Mod is an independent project designed to bring a more immersive and realistic driving experience to GTA 6 using steering wheels, pedals and dedicated simulation hardware.
+## What's new since v0.9.0
+- Adaptive steering geometry for normal and high-lock drift setups, with progressive drift anti-lock force correction.
+- Real Automatic HUD displays the actual gear in Drive and Sport (D1, D2, S1, S2).
+- Adjustable progressive clutch bite point, engagement range and curve.
+- Native clutch capacity and slip control on supported gearbox layouts.
+- Verified zero-torque behavior enables free-rev in neutral or with the clutch fully depressed, even while rolling; unverified layouts retain fallback protection.
+- Native clutch telemetry and separate fallback clutch assist.
+- Updated force feedback presets; personal hardware identifiers and calibrations are excluded.
 
-## Main Features
+## Known limitations
+**Adjustable cockpit camera is experimental and does not work reliably yet.** Occasional low RPM or slower acceleration can occur with partial clutch engagement. Real Automatic neutral and broader vehicle/hardware compatibility require more testing.
 
-- Steering wheel and pedal support
-- Customizable driving controls
-- Advanced Force Feedback configuration
-- 50 Force Feedback presets
-- In-game configuration menu
-- Manual transmission
-- Realistic automatic transmission
-- Simple automatic transmission
-- Separate vehicle profiles for cars, motorcycles and boats
-- Driving HUD
-- Automatic engine start option
-- Head tracking integration
-- Adjustable cockpit camera (experimental)
+## Building
+- Windows x64, Visual Studio C++ Build Tools, Windows SDK; use the x64 Native Tools Command Prompt.
+- Obtain the compatible ViceHook 0.35.0 developer SDK from the official project (https://github.com/0x000NULL/vicehook/releases/tag/v0.35.0). The SDK is not redistributed here because its redistribution terms have not been verified. Place ViceHook.def and the inc/ headers under Dependencies/ViceHookSDK/.
+- From src, run Build091.bat. Build artifacts remain in src and Dependencies/AudioHook27.
+- The build script is adapted to build the camera helper from its included source instead of copying a prebuilt executable from a parent directory.
+- The original release build log recorded successful regression tests. This source export has not been rebuilt or tested again.
+- The released reader binary came from the earlier v0.9.1 staging build; its C++ and resource files are byte-identical to the files in the native-clutch staging folder. The released mod and camera helper match the native-clutch staging binaries by SHA-256. See docs/SHA256SUMS.txt for the release hashes.
 
-## Head Tracking
-
-The mod includes optional head tracking integration.
-
-Head tracking is disabled by default and can be enabled through the mod settings.
-
-Compatibility depends on the tracking software and its supported output interface. Universal compatibility with all head, face and eye tracking applications is not guaranteed.
-
-## Development Status
-
-This project is under active development.
-
-Some features, particularly the adjustable cockpit camera, are experimental and are not yet considered final.
-
-Further improvements, optimizations and compatibility updates are planned.
-
-## Installation
-
-1. Make sure ViceHook is installed and compatible with your game version.
-2. Download the mod archive from the Releases section.
-3. Extract the downloaded archive.
-4. Copy the contents of the mod's `bin` folder into the game's `mods` folder.
-5. Launch the game.
-6. Configure your steering wheel, pedals and preferred settings.
-
-Please read the documentation included in the archive for detailed installation and configuration instructions.
-
-## Compatibility
-
-The mod has been developed and tested using a Thrustmaster TX steering wheel.
-
-Compatibility with other steering wheel models may vary depending on their drivers and supported interfaces.
-
-## Downloads
-
-The latest available version can be found in the [Releases](../../releases) section.
-
-## Feedback and Bug Reports
-
-Feedback, suggestions and bug reports are welcome through the GitHub Issues section.
-
-When reporting an issue, please include your steering wheel model, game version and a detailed description of the problem.
-
-## License
-
-Copyright © 2026 UDI Gaming & Simulation.
-All rights reserved.
-
-This mod is free for personal use.
-
-Gameplay videos, livestreams and monetized content featuring this mod are permitted.
-
-Unauthorized redistribution, republication and commercial distribution are prohibited.
-
-See the [LICENSE](LICENSE) file for the complete terms.
-
-## Disclaimer
-
-This is an unofficial modification and is not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two Interactive.
-
----
-
-**UDI Gaming & Simulation**
-
-Driven by passion for realistic driving and simulation.
+See docs/README_EN.txt and docs/README_RO.txt for installation, config/ for the distributed generic settings, and THIRD_PARTY for third-party license notices. NOTICE_UDI.txt contains proposed terms for the original UDI contributions; approval by their rights holder is required before publication. No game files or proprietary runtime binaries are included.

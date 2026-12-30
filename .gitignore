@@ -1,0 +1,13 @@
+*.exe
+*.asi
+*.dll
+*.obj
+*.lib
+*.exp
+*.res
+*.pdb
+*.ilk
+*.log
+*.bin
+build_temp/
+Dependencies/ViceHookSDK/

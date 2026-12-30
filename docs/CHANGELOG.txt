@@ -1,0 +1,38 @@
+GTA 6 UDI Wheel Mod v0.9.1
+
+EN - Changes since v0.9.0
+- Adaptive steering geometry for normal and high-lock drift setups;
+  progressive drift anti-lock force correction.
+- Real Automatic HUD displays the actual D/S gear (D1, D2, S1, S2).
+- Adjustable progressive clutch bite point, engagement range and curve.
+- Native clutch capacity and slip control for supported gearbox layouts.
+- Zero-torque verification enables free-rev in neutral or with the
+  clutch fully depressed, including while rolling. Unverified layouts
+  retain fallback protection.
+- Native clutch telemetry and separate fallback clutch assist.
+- Updated FFB presets from my tested setup; all personal hardware
+  identifiers, calibration and session confirmation are excluded.
+- Regression tests passed. Manual driving tested in Vodka Continued.
+  Real Automatic neutral in this revision and wider hardware/vehicle
+  compatibility still need testing.
+- Known limitation: occasional low RPM / slow acceleration with partial
+  clutch engagement. Adjustable cockpit camera remains experimental.
+
+RO - Modificari de la v0.9.0
+- Geometrie adaptiva a directiei pentru setup normal si drift cu bracaj
+  mare; corectie progresiva a fortei spre capatul cursei volanului.
+- HUD Real Automatic afiseaza treapta efectiva in D si S.
+- Punct de cuplare, plaja si curba a ambreiajului reglabile.
+- Control nativ al cuplarii si patinarii ambreiajului pentru cutiile
+  suportate.
+- Verificarea cuplului zero permite turarea in N sau cu ambreiajul la
+  podea chiar si in mers. Configuratiile neconfirmate pastreaza
+  protectia de rezerva.
+- Telemetrie suplimentara si asistenta de rezerva pentru ambreiaj.
+- Preseturi FFB din setup-ul testat; fara identificatori, calibrari si
+  confirmari hardware personale.
+- Teste automate trecute; proba manuala pe Vodka Continued efectuata.
+  Neutrul Real Automatic din aceasta revizie si compatibilitatea cu
+  alte vehicule / dispozitive mai necesita testare.
+- Limitare cunoscuta: rar, turatie joasa / accelerare lenta cu
+  ambreiajul la cuplare partiala. Camera cockpit ramane experimentala.

@@ -1,0 +1,9 @@
+SafetyHook 0.7.0 (cursey and contributors), Boost Software License 1.0.
+https://github.com/cursey/safetyhook/tree/v0.7.0
+Bundled Zydis and Zycore MIT license notices are preserved within their
+unmodified amalgamated C source and header.
+Sources and compiled objects from pinned local cache of
+safetyhook-amalgamated-zydis.zip; statically linked into the UDI ASI.
+The source references Kerosene MIT vehicle_audio.cpp research on the
+game's verified audio snapshot layout, not Kerosene's runtime.
+See existing THIRD_PARTY_KEROSENE.txt in project root.

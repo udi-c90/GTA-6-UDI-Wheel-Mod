@@ -1,0 +1,9 @@
+﻿UDI Gaming & Simulation — GTA 6 UDI Wheel Mod, v0.9.1
+Copyright (c) 2026 UDI Gaming & Simulation — original UDI contributions.
+PROPOSED DISTRIBUTION TERMS / CONDIȚII PROPUSE DE DISTRIBUȚIE
+For approval by the rights holder before public release.
+
+EN: Permission is intended for personal offline testing of the original UDI portions of this compiled mod. Redistribution, resale, removal of attribution or rebranding of the original UDI portions requires prior permission from their rights holder, subject to applicable law. Third-party components remain governed by their respective licenses and nothing here limits rights granted by those licenses. The software is provided as a test release without promises of compatibility. This unofficial community mod is not affiliated with or endorsed by the game publisher or hardware manufacturers. All third-party trademarks belong to their owners.
+
+RO: Permisiunea propusă este pentru testare personală offline a componentelor originale UDI ale modului compilat. Redistribuirea, revânzarea, eliminarea atribuirii sau rebranduirea acestor componente originale necesită acordul prealabil al titularului, în limitele legii aplicabile. Componentele terților rămân sub licențele proprii; acest text nu restrânge drepturile acordate prin acele licențe. Software-ul este o versiune de test, fără promisiuni de compatibilitate. Modul comunitar neoficial nu este afiliat sau aprobat de editorul jocului ori de producătorii hardware. Mărcile terților aparțin titularilor lor.
+
